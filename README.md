@@ -2,22 +2,17 @@
 
 ## Sida loo shido (How to run)
 
-**1. Backend (server)**
+**Hal meel (root) — client + server**
 ```bash
-cd server
-cp .env.example .env        # MONGO_URI iyo JWT_SECRET ku qor
+cp server/.env.example server/.env   # MONGO_URI iyo JWT_SECRET
+cp client/.env.example client/.env
 npm install
-npm run seed                # admin@ams.com / admin123 + xog tijaabo ah
-npm run dev                 # http://localhost:5000
+npm run install:all
+npm run seed                         # admin@ams.com / admin123 + xog tijaabo ah
+npm run dev                          # API :5000 · Portal :5173
 ```
 
-**2. Frontend (client)**
-```bash
-cd client
-cp .env.example .env
-npm install
-npm run dev                 # http://localhost:5173
-```
+Scripts kale: `npm run dev:server` · `npm run dev:client` · `npm run seed`
 
 Haddii server-ku shaqayn waayo, client-ku wuxuu si toos ah ugu wareegayaa **Demo mode** (xogta waxay ku jirtaa memory-ga), sidaas darteed UI-ga marwalba wuu shaqeeyaa.
 
